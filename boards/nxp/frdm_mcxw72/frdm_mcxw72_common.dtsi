@@ -23,7 +23,7 @@
 		compatible = "gpio-leds";
 
 		blue_led: led {
-			gpios = <&gpioc 1 GPIO_ACTIVE_HIGH>;
+			gpios = <&gpioc 1 GPIO_ACTIVE_LOW>;
 		};
 	};
 
